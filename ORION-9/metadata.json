@@ -1,0 +1,6 @@
+{
+  "name": "ORION-9: Рудный Предел",
+  "description": "3D-симулятор горнодобывающего ровера на Three.js с физикой движения, добычей минералов, переработкой, магазином улучшений, автономными дронами и сохранением прогресса.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
