@@ -1,0 +1,158 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img" aria-labelledby="title desc">
+<title id="title">ORION-9 FPS reboot visual moodboard</title>
+<desc id="desc">Original dark industrial science-fiction design board showing an exoplanet, research base, first-person explorer silhouette and ten fictional energy devices.</desc>
+<defs>
+  <linearGradient id="bg" x2="0" y2="1"><stop stop-color="#111b2b"/><stop offset="1" stop-color="#070b13"/></linearGradient>
+  <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#243b55"/><stop offset=".58" stop-color="#b66d50"/><stop offset="1" stop-color="#171e2b"/></linearGradient>
+  <linearGradient id="metal" x2="0" y2="1"><stop stop-color="#e2e8f0"/><stop offset=".45" stop-color="#718096"/><stop offset="1" stop-color="#263548"/></linearGradient>
+  <linearGradient id="cyan" x2="1" y2="0"><stop stop-color="#0e7490"/><stop offset=".5" stop-color="#67e8f9"/><stop offset="1" stop-color="#0891b2"/></linearGradient>
+  <linearGradient id="orange" x2="1" y2="0"><stop stop-color="#92400e"/><stop offset=".5" stop-color="#fbbf24"/><stop offset="1" stop-color="#d97706"/></linearGradient>
+  <filter id="glow"><feGaussianBlur stdDeviation="7" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" fill="none" stroke="#294156" stroke-opacity=".25" stroke-width="1"/></pattern>
+</defs>
+<rect width="1600" height="1100" fill="url(#bg)"/>
+<rect width="1600" height="1100" fill="url(#grid)" opacity=".55"/>
+<text x="54" y="62" fill="#e2e8f0" font-family="Arial,sans-serif" font-size="34" font-weight="700" letter-spacing="3">ORION-9</text>
+<text x="56" y="94" fill="#67e8f9" font-family="Arial,sans-serif" font-size="15" letter-spacing="5">EXOPLANET EXPEDITION / FPS REBOOT</text>
+<text x="1545" y="67" text-anchor="end" fill="#94a3b8" font-family="Arial,sans-serif" font-size="14">VISUAL DIRECTION 01</text>
+<path d="M54 116H1546" stroke="#2b485d" stroke-width="2"/>
+
+<!-- Planet landscape -->
+<g transform="translate(54 142)">
+ <rect width="720" height="300" rx="18" fill="url(#sky)" stroke="#38556c"/>
+ <circle cx="580" cy="82" r="37" fill="#dbeafe" opacity=".8"/>
+ <circle cx="580" cy="82" r="50" fill="#67e8f9" opacity=".08" filter="url(#glow)"/>
+ <path d="M0 200L92 126 152 184 238 92 318 194 418 112 492 197 590 143 720 207V300H0Z" fill="#293849"/>
+ <path d="M0 235L105 196 194 217 288 168 386 223 502 183 604 223 720 194V300H0Z" fill="#182634"/>
+ <path d="M0 264Q170 230 310 266T720 252V300H0Z" fill="#111923"/>
+ <path d="M465 231V171H560V231M480 171V140H545V171M492 140V119H532V140" fill="none" stroke="#cbd5e1" stroke-width="6"/>
+ <path d="M475 187H550M488 207H540" stroke="#06b6d4" stroke-width="5" filter="url(#glow)"/>
+ <path d="M0 276H720" stroke="#f59e0b" stroke-opacity=".6"/>
+ <text x="24" y="34" fill="#f8fafc" font-family="Arial,sans-serif" font-size="19" font-weight="700">01 / EXOPLANET SURFACE</text>
+ <text x="24" y="62" fill="#cbd5e1" font-family="Arial,sans-serif" font-size="13">Crater fields · mineral ridges · distant ORION-9 outpost</text>
+</g>
+
+<!-- Cave environment -->
+<g transform="translate(800 142)">
+ <rect width="746" height="300" rx="18" fill="#101b2c" stroke="#38556c"/>
+ <path d="M0 0H746V66Q650 8 572 69T390 75T206 56T0 100Z" fill="#263448"/>
+ <path d="M0 0V300H82L128 190 190 130 235 300H0M746 0V300H650L608 178 545 132 508 300H746" fill="#1e293b"/>
+ <path d="M0 250Q140 225 248 250T480 244T746 258V300H0Z" fill="#0b121d"/>
+ <path d="M360 255V158M350 175L360 145 370 175" stroke="#64748b" stroke-width="7" fill="none"/>
+ <path d="M280 240L294 206 309 240M456 248L470 202 486 248" fill="#155e75" opacity=".65"/>
+ <g fill="#22d3ee" filter="url(#glow)"><circle cx="296" cy="210" r="5"/><circle cx="472" cy="207" r="5"/><circle cx="533" cy="238" r="4"/></g>
+ <path d="M150 80L170 120M590 70L570 111" stroke="#38bdf8" stroke-opacity=".5" stroke-width="3"/>
+ <text x="24" y="34" fill="#f8fafc" font-family="Arial,sans-serif" font-size="19" font-weight="700">02 / MINERAL CAVERN</text>
+ <text x="24" y="62" fill="#cbd5e1" font-family="Arial,sans-serif" font-size="13">Human-scale passages · readable floor · rare crystal seams</text>
+</g>
+
+<!-- First person character panel -->
+<g transform="translate(54 468)">
+ <rect width="340" height="574" rx="18" fill="#101a29" stroke="#38556c"/>
+ <text x="24" y="38" fill="#f8fafc" font-family="Arial,sans-serif" font-size="19" font-weight="700">03 / EXPLORER POV</text>
+ <text x="24" y="64" fill="#94a3b8" font-family="Arial,sans-serif" font-size="12">Armored human suit · visible hands · eye-level camera</text>
+ <path d="M32 98H308V540H32Z" fill="#0b121d" stroke="#233d52"/>
+ <path d="M32 404L120 330 190 370 308 315V540H32Z" fill="#17283a"/>
+ <path d="M32 462L130 410 220 442 308 400V540H32Z" fill="#111c29"/>
+ <path d="M62 540L114 400 158 389 175 443 146 540Z" fill="#26384a" stroke="#64748b" stroke-width="3"/>
+ <path d="M215 540L202 438 239 389 276 404 304 540Z" fill="#26384a" stroke="#64748b" stroke-width="3"/>
+ <path d="M104 445L140 421 161 433 151 485 116 496Z" fill="url(#metal)" stroke="#94a3b8" stroke-width="3"/>
+ <path d="M216 432L244 418 270 438 281 485 240 493Z" fill="url(#metal)" stroke="#94a3b8" stroke-width="3"/>
+ <path d="M126 456L147 446M232 453L257 444" stroke="#22d3ee" stroke-width="5" filter="url(#glow)"/>
+ <circle cx="169" cy="286" r="8" fill="#67e8f9" opacity=".9"/>
+ <path d="M155 286H183M169 272V300" stroke="#67e8f9" opacity=".55"/>
+ <text x="170" y="520" text-anchor="middle" fill="#94a3b8" font-family="Arial,sans-serif" font-size="11">REFERENCE SILHOUETTE — NOT FINAL MODEL</text>
+</g>
+
+<!-- Weapon cards -->
+<g transform="translate(420 468)">
+ <text x="0" y="30" fill="#f8fafc" font-family="Arial,sans-serif" font-size="19" font-weight="700">04 / COLLECTION — TEN FICTIONAL DEVICES</text>
+ <text x="0" y="55" fill="#94a3b8" font-family="Arial,sans-serif" font-size="12">Distinct silhouettes · graphite + titanium · cyan energy · restrained orange markers</text>
+
+ <g transform="translate(0 82)">
+  <rect width="350" height="142" rx="14" fill="#111d2b" stroke="#2b485d"/>
+  <text x="18" y="27" fill="#67e8f9" font-family="Arial,sans-serif" font-size="12">01 / PULSE PISTOL</text>
+  <path d="M80 66H196L214 82 195 98H132L122 125H95L103 96H80Z" fill="url(#metal)" stroke="#64748b" stroke-width="3"/>
+  <circle cx="164" cy="81" r="13" fill="#083344" stroke="#22d3ee" stroke-width="5" filter="url(#glow)"/>
+  <path d="M215 82H248" stroke="#22d3ee" stroke-width="4" filter="url(#glow)"/>
+  <text x="260" y="85" fill="#cbd5e1" font-family="Arial,sans-serif" font-size="12">Compact</text>
+  <text x="260" y="103" fill="#94a3b8" font-family="Arial,sans-serif" font-size="11">Starter</text>
+ </g>
+ <g transform="translate(370 82)">
+  <rect width="350" height="142" rx="14" fill="#111d2b" stroke="#2b485d"/>
+  <text x="18" y="27" fill="#67e8f9" font-family="Arial,sans-serif" font-size="12">02 / ION CARBINE</text>
+  <path d="M50 74H244L280 82 245 91H50L35 83Z" fill="url(#metal)" stroke="#64748b" stroke-width="3"/>
+  <path d="M96 62H222M96 102H222" stroke="#22d3ee" stroke-width="5" filter="url(#glow)"/>
+  <path d="M95 90L107 125H132L127 90Z" fill="#334155"/>
+  <text x="260" y="120" fill="#94a3b8" font-family="Arial,sans-serif" font-size="11">Long profile</text>
+ </g>
+
+ <g transform="translate(0 240)">
+  <rect width="350" height="142" rx="14" fill="#111d2b" stroke="#2b485d"/>
+  <text x="18" y="27" fill="#67e8f9" font-family="Arial,sans-serif" font-size="12">03 / ARC PROJECTOR</text>
+  <path d="M82 72H203V99H82Z" fill="url(#metal)" stroke="#64748b" stroke-width="3"/>
+  <path d="M202 72L224 58 245 82 224 112 202 99Z" fill="#334155" stroke="#67e8f9" stroke-width="3"/>
+  <path d="M244 83Q266 51 281 78T314 82" fill="none" stroke="#22d3ee" stroke-width="4" filter="url(#glow)"/>
+  <text x="18" y="126" fill="#94a3b8" font-family="Arial,sans-serif" font-size="11">Split emitter geometry</text>
+ </g>
+ <g transform="translate(370 240)">
+  <rect width="350" height="142" rx="14" fill="#111d2b" stroke="#2b485d"/>
+  <text x="18" y="27" fill="#67e8f9" font-family="Arial,sans-serif" font-size="12">04 / CRYO PROJECTOR</text>
+  <rect x="76" y="62" width="150" height="43" rx="18" fill="url(#metal)" stroke="#64748b" stroke-width="3"/>
+  <rect x="122" y="67" width="70" height="33" rx="13" fill="#0e7490" stroke="#67e8f9" stroke-width="3"/>
+  <path d="M226 83H278" stroke="#67e8f9" stroke-width="6" filter="url(#glow)"/>
+  <text x="18" y="126" fill="#94a3b8" font-family="Arial,sans-serif" font-size="11">Transparent frost chamber</text>
+ </g>
+
+ <g transform="translate(0 398)">
+  <rect width="350" height="142" rx="14" fill="#111d2b" stroke="#2b485d"/>
+  <text x="18" y="27" fill="#67e8f9" font-family="Arial,sans-serif" font-size="12">05 / GRAV MANIPULATOR</text>
+  <circle cx="150" cy="83" r="43" fill="none" stroke="#94a3b8" stroke-width="9"/>
+  <circle cx="150" cy="83" r="27" fill="none" stroke="#22d3ee" stroke-width="6" filter="url(#glow)"/>
+  <circle cx="150" cy="83" r="8" fill="#67e8f9"/>
+  <path d="M193 83H230L252 94" fill="none" stroke="url(#metal)" stroke-width="16"/>
+  <text x="18" y="126" fill="#94a3b8" font-family="Arial,sans-serif" font-size="11">Floating concentric rings</text>
+ </g>
+ <g transform="translate(370 398)">
+  <rect width="350" height="142" rx="14" fill="#111d2b" stroke="#2b485d"/>
+  <text x="18" y="27" fill="#67e8f9" font-family="Arial,sans-serif" font-size="12">06 / SONIC RESONATOR</text>
+  <path d="M68 72H186L210 83 186 96H68Z" fill="url(#metal)" stroke="#64748b" stroke-width="3"/>
+  <path d="M214 54Q260 83 214 112M237 46Q301 83 237 120" fill="none" stroke="#22d3ee" stroke-width="5" filter="url(#glow)"/>
+  <text x="18" y="126" fill="#94a3b8" font-family="Arial,sans-serif" font-size="11">Layered resonance rings</text>
+ </g>
+
+ <g transform="translate(0 556)">
+  <rect width="350" height="142" rx="14" fill="#111d2b" stroke="#2b485d"/>
+  <text x="18" y="27" fill="#67e8f9" font-family="Arial,sans-serif" font-size="12">07 / PHOTON BOW</text>
+  <path d="M123 55Q58 83 123 116M123 55L210 83 123 116" fill="none" stroke="url(#metal)" stroke-width="10"/>
+  <path d="M123 55L123 116" stroke="#22d3ee" stroke-width="4" filter="url(#glow)"/>
+  <text x="230" y="89" fill="#94a3b8" font-family="Arial,sans-serif" font-size="11">Energy string</text>
+ </g>
+ <g transform="translate(370 556)">
+  <rect width="350" height="142" rx="14" fill="#111d2b" stroke="#2b485d"/>
+  <text x="18" y="27" fill="#67e8f9" font-family="Arial,sans-serif" font-size="12">08 / MINING BEAM</text>
+  <path d="M62 70H196L225 83 196 98H62Z" fill="url(#metal)" stroke="#64748b" stroke-width="3"/>
+  <circle cx="222" cy="83" r="23" fill="none" stroke="#22d3ee" stroke-width="7" filter="url(#glow)"/>
+  <path d="M245 83H301" stroke="#67e8f9" stroke-width="5" filter="url(#glow)"/>
+  <text x="18" y="126" fill="#94a3b8" font-family="Arial,sans-serif" font-size="11">Mineral extraction tool</text>
+ </g>
+
+ <g transform="translate(0 714)">
+  <rect width="350" height="142" rx="14" fill="#111d2b" stroke="#2b485d"/>
+  <text x="18" y="27" fill="#67e8f9" font-family="Arial,sans-serif" font-size="12">09 / PHASE EMITTER</text>
+  <path d="M88 60L164 60 196 83 164 106 88 106Z" fill="none" stroke="#cbd5e1" stroke-width="8"/>
+  <path d="M115 73L191 73 220 83 191 94 115 94Z" fill="none" stroke="#22d3ee" stroke-width="5" filter="url(#glow)"/>
+  <text x="240" y="89" fill="#94a3b8" font-family="Arial,sans-serif" font-size="11">Offset frames</text>
+ </g>
+ <g transform="translate(370 714)">
+  <rect width="350" height="142" rx="14" fill="#111d2b" stroke="#2b485d"/>
+  <text x="18" y="27" fill="#67e8f9" font-family="Arial,sans-serif" font-size="12">10 / NOVA PROJECTOR</text>
+  <path d="M49 72H225L253 83 225 97H49Z" fill="url(#metal)" stroke="#64748b" stroke-width="3"/>
+  <rect x="107" y="62" width="84" height="43" rx="16" fill="#0e7490" stroke="#67e8f9" stroke-width="4" filter="url(#glow)"/>
+  <circle cx="148" cy="83" r="12" fill="#dbeafe"/>
+  <path d="M254 83H306" stroke="url(#orange)" stroke-width="6" filter="url(#glow)"/>
+  <text x="18" y="126" fill="#94a3b8" font-family="Arial,sans-serif" font-size="11">Late-game energy device</text>
+ </g>
+</g>
+<text x="1544" y="1073" text-anchor="end" fill="#64748b" font-family="Arial,sans-serif" font-size="12">ORIGINAL DESIGN REFERENCE • NOT FINAL IN-GAME ASSETS</text>
+</svg>
